@@ -2,6 +2,8 @@
 
 Gofile.io bulk downloader rewritten in Go. Supports concurrency, resume, password-protected links, and optional interactive selection.
 
+Inspired by and written to honor the original https://github.com/ltsdw/gofile-downloader project.
+
 ---
 
 #### Requirements
